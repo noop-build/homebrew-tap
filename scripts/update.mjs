@@ -22,8 +22,7 @@ const cask = `cask "noop" do
   sha256 arm:   "${arm.sha256}",
          intel: "${intel.sha256}"
 
-  url "${BASE_URL}/Noop-#{version}-oss-mac-#{arch}.dmg",
-      verified: "downloads.noop.build/noop/desktop/"
+  url "${BASE_URL}/Noop-#{version}-oss-mac-#{arch}.dmg"
   name "Noop"
   desc "Desktop bots that run on your own coding agents"
   homepage "https://noop.build/"
@@ -35,7 +34,7 @@ const cask = `cask "noop" do
     end
   end
 
-  depends_on :macos
+  depends_on macos: ">= :monterey"
 
   app "Noop.app"
 

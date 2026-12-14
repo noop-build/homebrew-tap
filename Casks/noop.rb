@@ -5,8 +5,7 @@ cask "noop" do
   sha256 arm:   "8a322c780f76936157f542100acc35963409d09ed62ef145001490c1321a7992",
          intel: "90fc073c5c806b31af6a12a161cff8f0ff2857661d27d04e9148a8b1bd25a91d"
 
-  url "https://downloads.noop.build/noop/desktop/Noop-#{version}-oss-mac-#{arch}.dmg",
-      verified: "downloads.noop.build/noop/desktop/"
+  url "https://downloads.noop.build/noop/desktop/Noop-#{version}-oss-mac-#{arch}.dmg"
   name "Noop"
   desc "Desktop bots that run on your own coding agents"
   homepage "https://noop.build/"
@@ -18,7 +17,7 @@ cask "noop" do
     end
   end
 
-  depends_on :macos
+  depends_on macos: ">= :monterey"
 
   app "Noop.app"
 
