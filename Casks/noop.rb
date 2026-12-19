@@ -1,9 +1,9 @@
 cask "noop" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.0"
-  sha256 arm:   "8a322c780f76936157f542100acc35963409d09ed62ef145001490c1321a7992",
-         intel: "90fc073c5c806b31af6a12a161cff8f0ff2857661d27d04e9148a8b1bd25a91d"
+  version "0.1.1"
+  sha256 arm:   "594b6aa309ea8f4f2b5207418769544ea395d72616019802b35f0fc4bdc11f24",
+         intel: "01a9ac5949eeeeb43164711cffb30424bac0b04519d7cbb41f75213f35184010"
 
   url "https://downloads.noop.build/noop/desktop/Noop-#{version}-oss-mac-#{arch}.dmg"
   name "Noop"

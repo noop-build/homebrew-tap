@@ -1,12 +1,12 @@
 {
-    "version": "0.1.0",
+    "version": "0.1.1",
     "description": "Desktop bots that run on your own coding agents",
     "homepage": "https://noop.build/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://downloads.noop.build/noop/desktop/Noop-0.1.0-oss-win-x64.exe#/dl.7z",
-            "hash": "915416ec28af0968aab30f254c1e1057f61c58a6367a013ce2b9d133ab7bf351",
+            "url": "https://downloads.noop.build/noop/desktop/Noop-0.1.1-oss-win-x64.exe#/dl.7z",
+            "hash": "98151f356ab764dcd2aae3076da19b44a0a2d127f746ecd2056519c9ad0e4217",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\$PLUGINSDIR\\app-64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\$PLUGINSDIR\", \"$dir\\Uninstall*\" -Recurse -Force"
